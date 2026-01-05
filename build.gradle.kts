@@ -1,4 +1,5 @@
 plugins {
+    id("io.qameta.allure") version "2.11.2"
     id("java")
 }
 
@@ -18,21 +19,21 @@ val lombokVersion = "1.18.32"
 
 dependencies {
     // JUnit 5
-    testImplementation(platform("org.junit:junit-bom:$junitVersion"))
-    testImplementation("org.junit.jupiter:junit-jupiter")
+    implementation(platform("org.junit:junit-bom:$junitVersion"))
+    implementation("org.junit.jupiter:junit-jupiter")
 
     // AssertJ
-    testImplementation("org.assertj:assertj-core:$assertjVersion")
+    implementation("org.assertj:assertj-core:$assertjVersion")
 
     // Allure
-    testImplementation(platform("io.qameta.allure:allure-bom:$allureVersion"))
-    testImplementation("io.qameta.allure:allure-junit5")
-    testImplementation("io.qameta.allure:allure-rest-assured")
-    testImplementation("io.qameta.allure:allure-selenide")
-    testImplementation("org.aspectj:aspectjweaver:$aspectjweaverVersion")
+    implementation(platform("io.qameta.allure:allure-bom:$allureVersion"))
+    implementation("io.qameta.allure:allure-junit5")
+    implementation("io.qameta.allure:allure-rest-assured")
+    implementation("io.qameta.allure:allure-selenide")
+    implementation("org.aspectj:aspectjweaver:$aspectjweaverVersion")
 
     // Selenide
-    testImplementation("com.codeborne:selenide:$selenideVersion")
+    implementation("com.codeborne:selenide:$selenideVersion")
 
     // Lombok
     compileOnly("org.projectlombok:lombok:$lombokVersion")
