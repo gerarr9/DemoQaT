@@ -1,7 +1,6 @@
 package test;
 
 import extensions.SelenideExtensions;
-import org.example.ui.page.FormFieldPage;
 import org.example.ui.page.MainPage;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -12,11 +11,10 @@ public class first {
 
     @Test
     public void FormFieldTest() throws InterruptedException {
-        MainPage.of().openFormFieldsPage();
-        FormFieldPage formFieldPage = FormFieldPage.of();
-
-        formFieldPage.inputName("Ruslan");
-        formFieldPage.inputPassword("123321");
-        Thread.sleep(5000);
+        MainPage.of()
+                .openFormFieldsPage()
+                .inputNameField("Pop")
+                .inputPasswordField("12333");
+        Thread.sleep(3000);
     }
 }
